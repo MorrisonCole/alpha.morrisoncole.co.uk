@@ -43,7 +43,7 @@
     "globals": "17.15.0",
     "husky": "9.1.7",
     "jsonc-eslint-parser": "3.3.2",
-    "lint-staged": "17.7.0",
+    "lint-staged": "17.7.1",
     "playwright": "1.66.1",
     "prettier": "3.10.3",
     "remark-frontmatter": "5.0.0",
